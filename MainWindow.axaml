@@ -1,0 +1,50 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="CalculadoraUI.MainWindow"
+        Title="Calculadora"
+        Width="300" Height="520">
+        
+
+    <StackPanel Margin="10">
+        <TextBox x:Name="Display" FontSize="24" IsReadOnly="True" />
+
+        <!-- Linha para limpar e backspace -->
+        <WrapPanel Margin="0,10,0,0">
+            <Button Content="C" Width="120" Height="60" Click="Clear_Click"/>
+            <Button Content="⌫" Width="120" Height="60" Click="Backspace_Click"/>
+        </WrapPanel>
+
+        <WrapPanel Margin="0,10,0,0">
+            <Button Content="1" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="2" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="3" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="+" Width="60" Height="60" Click="Operation_Click"/>
+        </WrapPanel>
+
+        <WrapPanel>
+            <Button Content="4" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="5" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="6" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="-" Width="60" Height="60" Click="Operation_Click"/>
+        </WrapPanel>
+
+        <WrapPanel>
+            <Button Content="7" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="8" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="9" Width="60" Height="60" Click="Button_Click"/>
+            <Button Content="*" Width="60" Height="60" Click="Operation_Click"/>
+        </WrapPanel>
+
+        <WrapPanel>
+            <Button Content="0" Width="120" Height="60" Click="Button_Click"/>
+            <Button Content="=" Width="60" Height="60" Click="Equals_Click"/>
+            <Button Content="/" Width="60" Height="60" Click="Operation_Click"/>
+        </WrapPanel>
+
+        <!-- Linha extra para Fatorial e Primo -->
+        <WrapPanel Margin="0,10,0,0">
+            <Button Content="n!" Width="120" Height="60" Click="Fatorial_Click"/>
+            <Button Content="Primo?" Width="120" Height="60" Click="Primo_Click"/>
+        </WrapPanel>
+    </StackPanel>
+</Window>
